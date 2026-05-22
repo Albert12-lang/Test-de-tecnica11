@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso de envios de mensajeria</title>
+</head>
+<body>
+<script src="app.js"></script>
+<table border="2">
+    <thead>
+        <tr>
+            <th colspan="2" align="center">Zonas de la ciudad</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan="1" align="center">
+                Las 7 zonas            
+            </td>
+            <td>
+                <select id="zonas">
+                    <option value="1" selected>Zona 1</option>
+                    <option value="2">Zona 2</option>
+                    <option value="3">Zona 3</option>
+                    <option value="4">Zona 4</option>
+                    <option value="5">Zona 5</option>
+                    <option value="6">Zona 6</option>
+                    <option value="7">Zona 7</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center">
+                <button id="cargarEnvios">Cargar envios</button>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Comparación de los envios
+            </td>
+            <td id="zona-envio"></td>
+        </tr>
+        <tr>
+            <td>
+                Zonas que superaron el promedio
+            </td>
+            <td id="zonaPromedio"></td>
+        </tr>
+        <tr>
+            <td>
+                Zonas criticas
+            </td>
+            <td id="zonasCriticas"></td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center">
+                <button onclick="presentarEnvios">Presentar envios</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</body>
+</html>
